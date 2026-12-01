@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/*.db-shm
+**/*.db-wal
+.vs/
+node_modules/
+dist/
+bin/
+obj/

@@ -1,0 +1,26 @@
+@base = http://localhost:5000/api/chamado
+@id = 1
+
+### Listar todos
+GET {{base}}/listar
+
+### Cadastrar
+POST {{base}}/cadastrar
+Content-Type: application/json
+
+{"descricao":"Trocar memórias"}
+
+### Não resolvidos
+GET {{base}}/naoresolvidos
+
+### Iniciar atendimento (usar ID de chamado aberto)
+PATCH {{base}}/alterar/{{id}}
+
+### Resolver (mesmo ID)
+PATCH {{base}}/alterar/{{id}}
+
+### Resolvidos
+GET {{base}}/resolvidos
+
+### Conferir não resolvidos
+GET {{base}}/naoresolvidos
